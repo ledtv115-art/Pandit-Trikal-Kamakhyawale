@@ -1,0 +1,754 @@
+.text_mar {
+    color: #ffffff;
+    padding-top: 10px;
+    font-size: 18px;
+    font-weight: 500;
+}
+.t1 {
+    color: #501B32 !important;
+    font-family: 'Righteous', sans-serif !important;
+    font-weight: 400 !important;
+    font-size: 40px;
+    letter-spacing: 0.5px;
+}
+
+.bg1 {
+    background-color: #F5F5F5 !important;
+}
+.bg2 {background-color: #ECF6FA;}
+.bg3 {background-color: #FEF6E6;}
+
+.counter-icon {
+    color: #501B32 !important;
+    font-size: 70px !important;
+}
+.counter-text {
+    font-weight: 700 !important;
+    font-size: 20px !important;
+}
+.counter-num {
+    font-weight: 700 !important;
+}
+
+.as_heading {
+    padding: 30px 0 10px 0;
+    font-weight: 700;
+    display: block;
+    text-transform: capitalize;
+    color: #501B32;
+    font-family: Poppins;
+}
+
+/* Theme override: #501B32 (primary) & #172746 (secondary accent) */
+.bg-warning {
+    background-color: #172746 !important;
+    color: #ffffff !important;
+}
+.bg-warning h6,
+.bg-warning p,
+.bg-warning span,
+.bg-warning a {
+    color: #ffffff !important;
+}
+.btn-warning {
+    background-color: #172746 !important;
+    border-color: #172746 !important;
+    color: #ffffff !important;
+}
+.btn-warning:hover,
+.btn-warning:focus,
+.btn-warning:active {
+    background-color: #501B32 !important;
+    border-color: #501B32 !important;
+    color: #ffffff !important;
+}
+.text-warning {
+    color: #172746 !important;
+}
+.fact .text-dark,
+.fact .counter-icon {
+    color: #ffffff !important;
+}
+.about-right-img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 0;
+    border: none;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+    display: block;
+}
+
+@font-face {
+    font-family: 'Righteous';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../fonts/righteous-latin-ext.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: 'Righteous';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../fonts/righteous-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+h1,
+h2:not(.counter-num),
+.footer h4,
+.welcome-heading,
+.top-header-left a,
+.text_mar,
+.text_mar marquee,
+.service-card-title {
+    font-family: 'Righteous', sans-serif !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.5px;
+}
+.welcome-heading {
+    font-size: 42px;
+}
+@media (max-width: 767.98px) {
+    .welcome-heading {
+        font-size: 30px;
+    }
+}
+.top-header-left {
+    border-right: 2px solid #ffffff;
+}
+@media (max-width: 991.98px) {
+    .top-header-left {
+        border-right: none;
+        border-bottom: 2px solid #ffffff;
+    }
+}
+
+/* Unique Service Cards with overlapping Call & WhatsApp circular icons */
+.service-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    position: relative;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+    border: 1px solid rgba(23, 39, 70, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+}
+.service-card-img-wrap {
+    overflow: hidden;
+    border-radius: 8px 8px 0 0;
+}
+.service-card-img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+    transition: transform 0.4s ease;
+}
+@media (max-width: 767.98px) {
+    .service-card-img {
+        height: 260px;
+    }
+}
+.service-card:hover .service-card-img {
+    transform: scale(1.05);
+}
+.service-card-body {
+    padding: 22px 24px 40px 24px;
+    text-align: left;
+    flex: 1;
+}
+.service-card-title {
+    color: #501B32;
+    font-size: 21px;
+    margin: 0 0 12px 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e6e6e6;
+}
+.service-card-desc {
+    color: #444444;
+    font-size: 15px;
+    line-height: 1.65;
+    margin: 0;
+}
+.service-card-actions {
+    position: absolute;
+    left: 50%;
+    bottom: -24px;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    z-index: 2;
+}
+.service-icon-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+.service-icon-call {
+    border: 2px solid #172746;
+    color: #172746;
+}
+.service-icon-call:hover {
+    background-color: #172746;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+.service-icon-whatsapp {
+    border: 2px solid #25D366;
+    color: #25D366;
+}
+.service-icon-whatsapp:hover {
+    background-color: #25D366;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* Outlined Testimonial Cards with top overlapping avatar & circular nav arrows */
+.testimonial-subtitle {
+    color: #501B32;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+.testimonial-carousel .owl-stage {
+    display: flex;
+}
+.testimonial-carousel .owl-item {
+    display: flex;
+}
+.testimonial-card {
+    position: relative;
+    width: 100%;
+    margin-top: 48px;
+    padding: 58px 24px 28px 24px;
+    background-color: #ffffff;
+    border: 1.5px solid #172746;
+    border-radius: 4px;
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(23, 39, 70, 0.08);
+}
+.testimonial-avatar {
+    position: absolute;
+    top: -45px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90px !important;
+    height: 90px !important;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #ffffff;
+    padding: 3px;
+    border: 2px solid #172746;
+    box-shadow: 0 0 0 4px rgba(23, 39, 70, 0.14);
+}
+.testimonial-name {
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 16px;
+    color: #111111;
+    margin: 0 0 2px 0;
+}
+.testimonial-city {
+    font-size: 13.5px;
+    color: #555555;
+    margin: 0 0 14px 0;
+}
+.testimonial-quote {
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #444444;
+    margin: 0;
+}
+.testimonial-quote i {
+    color: #501B32;
+    font-size: 20px;
+    margin-right: 8px;
+    vertical-align: -1px;
+}
+.testimonial-carousel .owl-nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 26px;
+}
+.testimonial-carousel .owl-nav button.owl-prev,
+.testimonial-carousel .owl-nav button.owl-next {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #501B32 !important;
+    color: #ffffff !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    border: none;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+.testimonial-carousel .owl-nav button.owl-prev:hover,
+.testimonial-carousel .owl-nav button.owl-next:hover {
+    background-color: #172746 !important;
+    transform: translateY(-2px);
+}
+
+/* Professional Split Why Choose Us Section */
+.why-choose-section {
+    background-color: #ffffff;
+    border-top: 1px solid #ececec;
+    border-bottom: 1px solid #ececec;
+}
+.why-choose-left-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.why-choose-content {
+    padding: 48px 52px;
+    background-color: #ffffff;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.why-choose-eyebrow {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    color: #172746;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+.why-choose-title {
+    color: #501B32 !important;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.why-choose-desc {
+    color: #444444;
+    font-size: 15px;
+    line-height: 1.75;
+    margin-bottom: 16px;
+}
+.why-choose-btn {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: 8px;
+    padding: 12px 28px;
+    border: 1.5px solid #501B32;
+    color: #501B32;
+    background-color: transparent;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+.why-choose-btn:hover {
+    background-color: #501B32;
+    color: #ffffff;
+}
+@media (max-width: 767.98px) {
+    .why-choose-content {
+        padding: 32px 22px;
+    }
+    .why-choose-title {
+        font-size: 32px;
+    }
+}
+
+/* Real Stories WhatsApp Client Chat Section */
+.stories-section {
+    background-color: #ffffff;
+}
+.stories-badge {
+    display: inline-block;
+    background-color: rgba(80, 27, 50, 0.1);
+    color: #501B32;
+    border-radius: 30px;
+    padding: 6px 18px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.stories-title {
+    color: #172746 !important;
+    font-size: 36px;
+    margin: 14px 0 10px 0;
+}
+.stories-divider {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin: 0 auto 14px auto;
+}
+.stories-divider span:first-child {
+    width: 28px;
+    height: 3px;
+    background-color: #501B32;
+    border-radius: 2px;
+}
+.stories-divider span:last-child {
+    width: 28px;
+    height: 3px;
+    background-color: #172746;
+    border-radius: 2px;
+}
+.stories-subtitle {
+    color: #667085;
+    font-size: 15px;
+    margin-bottom: 34px;
+}
+.story-img-card {
+    border: 2px solid #172746;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: #ffffff;
+    box-shadow: 0 10px 26px rgba(23, 39, 70, 0.12);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.story-img-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(23, 39, 70, 0.18);
+}
+.story-img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+}
+@media (max-width: 767.98px) {
+    .stories-title {
+        font-size: 28px;
+    }
+    .story-img {
+        height: 440px;
+    }
+}
+
+/* Frequently Asked Questions (FAQ) 2-Column Accordion Section */
+.faq-section {
+    background: radial-gradient(circle at 42% 45%, rgba(80, 27, 50, 0.08) 0%, rgba(23, 39, 70, 0.04) 45%, #f8fafc 100%);
+}
+.faq-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #172746;
+    margin-bottom: 10px;
+}
+.faq-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #501B32;
+    display: inline-block;
+}
+.faq-heading {
+    color: #172746 !important;
+    font-size: 42px;
+    line-height: 1.15;
+    margin-bottom: 26px;
+}
+.faq-banner-box {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(23, 39, 70, 0.1);
+    border: 1px solid rgba(23, 39, 70, 0.12);
+    background-color: #ffffff;
+}
+.faq-banner-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.faq-item {
+    background-color: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(23, 39, 70, 0.12);
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(23, 39, 70, 0.04);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+    overflow: hidden;
+}
+.faq-item.active {
+    background-color: #ffffff;
+    border: 1.5px solid #172746;
+    box-shadow: 0 8px 22px rgba(23, 39, 70, 0.09);
+}
+.faq-question {
+    width: 100%;
+    background: transparent;
+    border: none;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    text-align: left;
+    font-size: 16.5px;
+    font-weight: 600;
+    color: #172746;
+    cursor: pointer;
+}
+.faq-question:focus {
+    outline: none;
+}
+.faq-icon {
+    flex-shrink: 0;
+    font-size: 15px;
+    color: #172746;
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+.faq-item.active .faq-icon {
+    color: #501B32;
+    transform: rotate(45deg);
+}
+.faq-answer {
+    display: none;
+    padding: 0 24px 20px 24px;
+    color: #4b5563;
+    font-size: 14.8px;
+    line-height: 1.7;
+    text-align: left;
+}
+.faq-item.active .faq-answer {
+    display: block;
+}
+@media (max-width: 991.98px) {
+    .faq-heading {
+        font-size: 34px;
+    }
+}
+@media (max-width: 767.98px) {
+    .faq-question {
+        padding: 16px 18px;
+        font-size: 15px;
+    }
+    .faq-answer {
+        padding: 0 18px 18px 18px;
+    }
+}
+
+/* Welcome Consultation Modal Popup */
+.welcome-popup-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(23, 39, 70, 0.72);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 999999;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.28s ease, visibility 0.28s ease;
+}
+.welcome-popup-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+.welcome-popup-box {
+    width: 100%;
+    max-width: 560px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    border-top: 4px solid #501B32;
+    box-shadow: 0 22px 55px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+    transform: translateY(-16px) scale(0.97);
+    transition: transform 0.28s ease;
+}
+.welcome-popup-overlay.show .welcome-popup-box {
+    transform: translateY(0) scale(1);
+}
+.welcome-popup-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 18px;
+    border-bottom: 1px solid #e5e7eb;
+    background-color: #f8fafc;
+}
+.welcome-popup-brand {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #172746;
+}
+.welcome-popup-x {
+    background: transparent;
+    border: none;
+    color: #6b7280;
+    font-size: 20px;
+    line-height: 1;
+    padding: 2px 6px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+.welcome-popup-x:hover {
+    color: #501B32;
+}
+.welcome-popup-body {
+    padding: 26px 28px 28px 28px;
+    text-align: center;
+}
+.welcome-popup-title {
+    font-family: 'Righteous', sans-serif !important;
+    font-weight: 400 !important;
+    font-size: 30px;
+    line-height: 1.25;
+    color: #501B32 !important;
+    margin: 0 0 14px 0;
+}
+.welcome-popup-sub {
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #172746;
+    margin: 0 0 10px 0;
+}
+.welcome-popup-trust {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #111827;
+    margin: 0 0 22px 0;
+}
+.welcome-popup-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.welcome-popup-call,
+.welcome-popup-wa {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffffff !important;
+    text-decoration: none;
+    transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.2s ease;
+}
+.welcome-popup-call {
+    background-color: #501B32;
+}
+.welcome-popup-call:hover {
+    background-color: #172746;
+    transform: translateY(-2px);
+}
+.welcome-popup-wa {
+    background-color: #1d9c13;
+}
+.welcome-popup-wa:hover {
+    background-color: #167a0e;
+    transform: translateY(-2px);
+}
+.welcome-popup-footer {
+    padding: 12px 18px;
+    border-top: 1px solid #e5e7eb;
+    text-align: right;
+    background-color: #f8fafc;
+}
+.welcome-popup-close-btn {
+    background-color: #172746;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.welcome-popup-close-btn:hover {
+    background-color: #501B32;
+}
+@media (max-width: 575.98px) {
+    .welcome-popup-body {
+        padding: 22px 18px 24px 18px;
+    }
+    .welcome-popup-title {
+        font-size: 23px;
+    }
+    .welcome-popup-sub {
+        font-size: 18px;
+    }
+}
+
+/* Framed Award Cards */
+.award-card {
+    background-color: #ffffff;
+    border: 3px solid #501B32;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 8px 22px rgba(23, 39, 70, 0.16);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.award-card:hover {
+    transform: translateY(-4px);
+    border-color: #172746;
+    box-shadow: 0 14px 28px rgba(80, 27, 50, 0.22);
+}
+.award-card-inner {
+    width: 100%;
+    height: 100%;
+    border: 2px solid #172746;
+    border-radius: 6px;
+    overflow: hidden;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.award-card-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    background-color: #ffffff;
+}
+
+
+
+
+
+
